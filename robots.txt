@@ -1,0 +1,3 @@
+# Unsolicited demo concept. Not the official Butter My Buns website.
+User-agent: *
+Disallow: /
