@@ -223,11 +223,9 @@ p { margin: 0 0 1em; }
 /* Reviews */
 .review-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 2rem; }
 .review { margin: 0; background: var(--white); padding: 1.8rem 1.6rem 1.4rem; border-radius: var(--radius); box-shadow: var(--shadow); position: relative; }
-.review::before { content: "\201C"; position: absolute; top: -.35em; left: .4em; font-family: var(--font-head); font-size: 5rem; color: var(--butter); line-height: 1; }
 .review blockquote { margin: 0 0 1rem; font-family: var(--font-head); font-size: 1.2rem; color: var(--crust); }
 .review blockquote p { margin: 0; }
 .review figcaption { font-size: .9rem; color: var(--muted); font-weight: 700; }
-.review figcaption::before { content: "★★★★★ "; color: #9A6A00; letter-spacing: .05em; }
 
 /* Orders form */
 .orders-grid { display: grid; gap: 2.5rem; }
